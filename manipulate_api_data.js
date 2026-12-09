@@ -1,4 +1,4 @@
-const API_URL = "https://matthew-dean-brown.github.io/lifechoices_api/";
+const API_URL = "https://matthew-dean-brown.github.io/lifechoices_api/"
 
 async function testAPI() {
   const response = await fetch(API_URL);
